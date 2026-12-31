@@ -1,0 +1,19 @@
+{
+  "breaches": [
+    "RPO",
+    "RTO"
+  ],
+  "capture": "CAPTURED",
+  "corruption": "REFUSED",
+  "deletion_authorized": false,
+  "independent_copy": "REPLICA_VERIFIED",
+  "missing_artifact": "REFUSED",
+  "objective_breach_decision": "HOLD",
+  "production_authorized": false,
+  "recovery": "RECOVERY_VERIFIED",
+  "retention_review_count": 1,
+  "rpo_ticks": 6,
+  "rto_ticks": 5,
+  "synthetic_exercise": true,
+  "verified_rows": 6
+}

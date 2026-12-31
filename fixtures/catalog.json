@@ -1,0 +1,42 @@
+[
+  {
+    "snapshot_id": "lab-recent",
+    "captured_at": 145,
+    "manifest_pin": "034a7e52c5c9534b709dc1dba403868399b0949f7c1933a67325c22077ffc221",
+    "replica_verified": true,
+    "restore_verified": true,
+    "hold": false
+  },
+  {
+    "snapshot_id": "lab-last",
+    "captured_at": 130,
+    "manifest_pin": "3547cb112ac4489af2310c0626cdba6f3097a2ad5a3b42ddd3b59c76c7a079a3",
+    "replica_verified": true,
+    "restore_verified": true,
+    "hold": false
+  },
+  {
+    "snapshot_id": "lab-held",
+    "captured_at": 90,
+    "manifest_pin": "c20dea4d876b5b8fb0a1814b43017030cea6d4ac30b2d9ae71b404d2faba49b5",
+    "replica_verified": true,
+    "restore_verified": true,
+    "hold": true
+  },
+  {
+    "snapshot_id": "lab-old",
+    "captured_at": 80,
+    "manifest_pin": "cba06b5736faf67e54b07b561eae94395e774c517a7d910a54369e1263ccfbd4",
+    "replica_verified": true,
+    "restore_verified": true,
+    "hold": false
+  },
+  {
+    "snapshot_id": "lab-unverified",
+    "captured_at": 60,
+    "manifest_pin": "97b7e2db799e2b79e65f418b42a7d3054c95b2d3ab1dba243039597e44a38084",
+    "replica_verified": false,
+    "restore_verified": false,
+    "hold": false
+  }
+]
